@@ -20,6 +20,24 @@ These dimensions are sent with all page views and events, allowing you to segmen
 1. 1. * optimization_status, 
 1. 1. * pillar_page
 
+🧩 1. Custom Dimensions (Event Scope)
+Name	Event Parameter	Scope	Description
+Region ID	region_id	Event	Tracks your internal “zone” or region source (e.g. zone4-remote).
+Content Intent	content_intent	Event	High-level purpose of the content (e.g. “educate”, “convert”, “inform”).
+Content Purpose	content_purpose	Event	The marketing purpose (e.g. “SEO Pillar”, “Case Study”, “Lead Magnet”).
+Content Topic	content_topic	Event	Topical classification used in your ALTC structure.
+Optimisation Status	optimization_status	Event	Shows whether the content is optimised or pending review.
+Pillar Page	pillar_page	Event	The parent page or pillar title for attribution.
+Pillar Type	pillar_type	Event	E.g. “Education”, “Conversion”, “Support”, “Authority”.
+Post Type	post_type	Event	WordPress post type (page, project, blog, etc.).
+Event Category	event_category	Event	Mirrors the GA4 recommended category concept for clarity in reporting.
+Event Label	event_label	Event	Adds contextual label (CTA name, section viewed, etc.).
+Service Type	service_type	Event	For service-specific CTAs or forms.
+Meeting Type	meeting_type	Event	Tracks meeting type (if defined via data attributes).
+Meeting Location	meeting_location	Event	Tracks meeting location if relevant.
+Ad Tag Types	ad_tag_types	Event	Pipe-separated list of ad networks detected on the page.
+Ad Tag Count	ad_tag_count	Event	Number of ad tracking tags detected on page.
+
 3. Set all dimensions to "Event scope" with matching event parameter names
 4. Wait 24-48 hours for data to populate
 5. Use these dimensions in your GA4 reports and explorations
