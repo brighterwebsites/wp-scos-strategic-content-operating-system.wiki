@@ -12,13 +12,14 @@ These dimensions are sent with all page views and events, allowing you to segmen
 
 ## GA4 Setup Instructions
 
-Go to GA4 Admin ? Data display ? Custom definitions
-Create custom dimensions for: 
-* content_intent, 
-* content_purpose, 
-* content_topic, 
-* optimization_status, 
-* pillar_page
-Set all dimensions to "Event scope" with matching event parameter names
-Wait 24-48 hours for data to populate
-Use these dimensions in your GA4 reports and explorations
+1. Go to GA4 Admin ? Data display ? Custom definitions
+2. 1. Create custom dimensions for: 
+1. 1. * content_intent, 
+1. 1. * content_purpose, 
+1. 1. * content_topic, 
+1. 1. * optimization_status, 
+1. 1. * pillar_page
+
+3. Set all dimensions to "Event scope" with matching event parameter names
+4. Wait 24-48 hours for data to populate
+5. Use these dimensions in your GA4 reports and explorations
