@@ -48,6 +48,7 @@ Here’s exactly what you’d register in **GA4 → Admin → Custom Definitions
 | **Ad Tag Types** | `ad_tag_types` | Event | Pipe-separated list of ad networks detected on the page. |
 | **Ad Tag Count** | `ad_tag_count` | Event | Number of ad tracking tags detected on page. |
 
+
 ---
 
 ## **💰 2\. Custom Metrics (Event Scope)**
@@ -55,9 +56,20 @@ Here’s exactly what you’d register in **GA4 → Admin → Custom Definitions
 | Name | Event Parameter | Scope | Description |
 | :---- | :---- | :---- | :---- |
 | **Event Value (AUD)** | `value` | Event | Tracks the numeric value for CTAs and conversions. |
+| **Depth Percent** | `depth_percent` | Event | Scroll Depth Percentage (sum) → total of all values sent. |
 | **Ad Tag Count (Metric)** | `ad_tag_count` | Event | Optional if you prefer to see total ad tag detections as a number. |
 
 *(GA4 will ignore duplicate names between metric and dimension, so you can use both for numeric aggregation.)*
+
+## **💰 Calculated metrics **
+
+| Name | API name | Formula | Unit | Description |
+| :---- | :---- | :---- | :---- |:---- |
+| **Average Scroll Depth** | `calcMetric:average_scroll_depth` | {depth_percent} /{Event count} | Standard | Average of depth_percent per scroll event |
+
+
+*(GA4 will ignore duplicate names between metric and dimension, so you can use both for numeric aggregation.)*
+
 
 ---
 
